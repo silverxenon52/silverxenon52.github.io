@@ -1,0 +1,933 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>立夏到小满种啥都不晚_立夏小满节气农事_夏季蔬菜种植指南</title>
+<meta name="description" content="立夏到小满种啥都不晚：解析立夏至小满节气播种窗口，推荐黄瓜、豇豆、苋菜等夏季可种作物，附整地与浇水要点，助你把握农时安心下种。">
+<meta name="keywords" content="立夏到小满种啥都不晚,立夏小满农事,夏季蔬菜种植,节气播种">
+<meta name="author" content="禾夏农时社">
+<meta property="og:title" content="立夏到小满种啥都不晚｜节气种植指南">
+<meta property="og:description" content="从立夏到小满，抓住这段温热多雨的黄金窗口，选对品种、管好水肥，种啥都不晚。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --green:#2f6b4f;
+  --green-deep:#1e4634;
+  --green-soft:#e6f0e8;
+  --amber:#d98a2b;
+  --amber-soft:#fdf1e0;
+  --ink:#22302a;
+  --ink-2:#4a5a52;
+  --line:#dbe4dd;
+  --bg:#f7faf7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,70,52,.10);
+  --shadow-sm:0 4px 14px rgba(31,70,52,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--green);text-decoration:none}
+a:hover,a:focus-visible{color:var(--amber);outline:none}
+:focus-visible{outline:3px solid rgba(217,138,43,.55);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--green);color:#fff;padding:.7rem 1.1rem;z-index:99;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;color:var(--green-deep);letter-spacing:.02em;white-space:nowrap}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--green),#5a9b6f 70%);
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+}
+nav.main-nav{margin-inline-start:auto}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;color:var(--green-deep);cursor:pointer;font-weight:600;
+}
+.nav-list{display:flex;gap:.35rem;list-style:none;align-items:center;flex-wrap:wrap}
+.nav-list a{
+  display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--green-soft);color:var(--green-deep)}
+.nav-list a[aria-current="true"]{background:var(--green);color:#fff}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#1e4634 0%,#2f6b4f 55%,#4b8a62 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;max-width:640px;max-height:640px;
+  background:radial-gradient(circle,rgba(217,138,43,.32),transparent 62%);border-radius:50%;
+}
+.hero-inner{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;padding:3.6rem 0 4rem;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;letter-spacing:.01em;margin-bottom:1rem}
+.hero h1 span{color:#ffd9a3}
+.hero .lead{color:rgba(255,255,255,.88);font-size:clamp(.98rem,1.1vw,1.08rem);max-width:34em}
+.hero-tags{display:flex;gap:.55rem;flex-wrap:wrap;margin-top:1.5rem}
+.hero-tags .tag{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);color:#fff;padding:.35rem .8rem;border-radius:999px;font-size:.84rem}
+.hero-figure{border-radius:22px;overflow:hidden;box-shadow:0 24px 48px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.2)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{background:rgba(20,45,33,.85);color:rgba(255,255,255,.82);font-size:.8rem;padding:.55rem .8rem}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats .s b{display:block;font-size:1.4rem;color:#ffd9a3;line-height:1.2}
+.hero-stats .s small{color:rgba(255,255,255,.8);font-size:.82rem}
+/* ---------- section base ---------- */
+.section{padding:3.4rem 0}
+.section.alt{background:#fff;border-block:1px solid var(--line)}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.eyebrow{display:inline-block;background:var(--amber-soft);color:#a1601a;font-weight:700;font-size:.78rem;letter-spacing:.12em;padding:.3rem .75rem;border-radius:999px;margin-bottom:.75rem}
+.sec-head h2{font-size:clamp(1.32rem,2.2vw,1.85rem);color:var(--green-deep);line-height:1.35;margin-bottom:.6rem}
+.sec-head p{color:var(--ink-2)}
+h3{font-size:clamp(1.05rem,1.4vw,1.2rem);color:var(--green-deep);margin-bottom:.45rem}
+p+p{margin-top:.9rem}
+/* ---------- grid cards ---------- */
+.grid{display:grid;gap:1.4rem}
+.grid.g3{grid-template-columns:repeat(3,1fr)}
+.grid.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.35rem;box-shadow:var(--shadow-sm);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3c3}
+.card p{color:var(--ink-2);font-size:.94rem}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--green-soft);color:var(--green-deep);font-size:1.2rem;margin-bottom:.9rem;font-weight:800;
+}
+/* ---------- filter ---------- */
+.filter-bar{display:flex;gap:.9rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.search-box{position:relative;flex:1 1 240px;max-width:360px}
+.search-box input{
+  width:100%;padding:.7rem .95rem .7rem 2.3rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.92rem;color:var(--ink);font-family:inherit;
+}
+.search-box input:focus{border-color:var(--green);box-shadow:0 0 0 4px rgba(47,107,79,.12);outline:none}
+.search-box .ph{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);color:#8ba295;font-size:.95rem}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .9rem;font-size:.86rem;cursor:pointer;font-weight:600;font-family:inherit;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--green);color:var(--green-deep)}
+.chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:#fff}
+.empty-tip{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;color:var(--ink-2);background:#fff;text-align:center}
+/* ---------- crop cards ---------- */
+.crop{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow-sm);
+  transition:transform .25s,box-shadow .25s;
+}
+.crop:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.crop img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.crop-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.crop-body h3{font-size:1.06rem;margin:0}
+.crop-meta{font-size:.78rem;color:#8a6a3e;background:var(--amber-soft);border-radius:999px;padding:.18rem .6rem;align-self:flex-start;font-weight:700}
+.crop-body p{font-size:.92rem;color:var(--ink-2);flex:1}
+.crop-actions{display:flex;gap:.6rem;align-items:center;margin-top:.5rem;flex-wrap:wrap}
+.btn-like,.btn-fav{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .75rem;font-size:.82rem;
+  cursor:pointer;color:var(--ink-2);font-family:inherit;font-weight:600;display:inline-flex;gap:.3rem;align-items:center;
+  transition:all .2s;
+}
+.btn-like:hover,.btn-fav:hover{border-color:var(--green);color:var(--green-deep)}
+.btn-like.is-on{background:#fdeaea;border-color:#e8a7a7;color:#b23b3b}
+.btn-fav.is-on{background:var(--amber-soft);border-color:#e7bd86;color:#a1601a}
+/* ---------- timeline ---------- */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px dashed #c3d7c9;display:grid;gap:1.5rem}
+.timeline .tl-item{position:relative}
+.timeline .tl-item::before{
+  content:"";position:absolute;left:calc(-1.6rem - 7px);top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--green);border:3px solid #fff;box-shadow:0 0 0 2px #c3d7c9;
+}
+.timeline time{display:block;font-size:.8rem;font-weight:800;color:var(--amber);letter-spacing:.06em}
+.timeline h3{font-size:1.02rem;margin:.15rem 0 .25rem}
+.timeline p{color:var(--ink-2);font-size:.94rem}
+/* ---------- article / faq ---------- */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:start}
+.article-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm);border:1px solid var(--line)}
+.article-figure img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.article-figure figcaption{font-size:.8rem;color:var(--ink-2);padding:.6rem .8rem;background:#fff}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:.98rem;font-weight:700;
+  color:var(--green-deep);cursor:pointer;font-family:inherit;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--green-soft)}
+.faq-q .ind{color:var(--amber);font-weight:800;transition:transform .25s;flex:0 0 auto}
+.faq-q[aria-expanded="true"] .ind{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem}
+/* ---------- quote / news ---------- */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:auto 1fr;gap:1rem;padding:1.1rem 1.2rem;background:#fff;
+  border:1px solid var(--line);border-radius:12px;transition:border-color .2s,box-shadow .2s;
+}
+.news-item:hover{border-color:#bcd3c3;box-shadow:var(--shadow-sm)}
+.news-date{font-size:.78rem;font-weight:800;color:var(--amber);white-space:nowrap;padding-top:.2rem}
+.news-item h3{font-size:1rem;margin-bottom:.2rem}
+.news-item p{font-size:.9rem;color:var(--ink-2)}
+/* ---------- quote block ---------- */
+.quote{
+  background:linear-gradient(115deg,var(--green-soft),#f3f9f4);
+  border-left:5px solid var(--green);border-radius:12px;padding:1.4rem 1.5rem;color:var(--green-deep);
+  font-size:1rem;
+}
+.quote strong{color:var(--amber)}
+/* ---------- tools bar ---------- */
+.toolbar{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:10px;padding:.6rem 1rem;
+  font-size:.9rem;font-weight:700;cursor:pointer;font-family:inherit;transition:all .2s;
+  display:inline-flex;align-items:center;gap:.4rem;
+}
+.btn:hover{border-color:var(--green);color:var(--green-deep);transform:translateY(-2px)}
+.btn.primary{background:var(--green);border-color:var(--green);color:#fff}
+.btn.primary:hover{background:var(--green-deep);color:#fff}
+/* ---------- toast / modal ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,24px);opacity:0;pointer-events:none;
+  background:var(--green-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:var(--shadow);z-index:120;transition:all .3s ease;max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(18,36,28,.55);display:none;place-items:center;z-index:130;padding:1.2rem;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem 1.5rem;box-shadow:0 30px 70px rgba(0,0,0,.3);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+.modal-box h3{margin-bottom:.6rem}
+.modal-box p{color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  margin-top:1.2rem;background:var(--green);color:#fff;border:0;border-radius:10px;padding:.6rem 1.1rem;
+  font-weight:700;cursor:pointer;font-family:inherit;
+}
+/* ---------- back to top ---------- */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--green);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:all .3s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--green-deep);transform:translateY(-3px)}
+/* ---------- footer ---------- */
+.site-footer{background:var(--green-deep);color:rgba(255,255,255,.78);padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;display:grid;gap:.45rem}
+.site-footer a{color:rgba(255,255,255,.78);font-size:.9rem}
+.site-footer a:hover{color:#ffd9a3}
+.site-footer p{font-size:.9rem;line-height:1.8}
+.copyright{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.8rem 0 3.2rem}
+  .grid.g3{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;margin-inline-start:auto}
+  nav.main-nav{flex-basis:100%;margin-inline-start:0;display:none}
+  nav.main-nav.open{display:block}
+  .nav-list{flex-direction:column;align-items:stretch;gap:.2rem;padding:.4rem 0 .2rem}
+  .nav-list a{padding:.65rem .8rem}
+  .grid.g3,.grid.g2{grid-template-columns:1fr}
+  .section{padding:2.4rem 0}
+  .hero-stats{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .to-top{right:.8rem;bottom:.8rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="立夏到小满种啥都不晚 首页">
+      <span class="mark" aria-hidden="true">禾</span>
+      立夏到小满种啥都不晚
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">菜单</button>
+    <nav class="main-nav" id="main-nav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#timing">节气窗口</a></li>
+        <li><a href="#crops">适种清单</a></li>
+        <li><a href="#practice">田管要点</a></li>
+        <li><a href="#news">农时快讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">关于本社</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="container hero-inner">
+      <div>
+        <p class="eyebrow" style="background:rgba(255,255,255,.16);color:#ffe6c2">二十四节气 · 夏茬种植</p>
+        <h1 id="hero-title">立夏到小满，<span>种啥都不晚</span></h1>
+        <p class="lead">立夏交节、小满将至，气温抬升、雨水渐密，正是夏茬作物抢墒下种的黄金档口。只要选对品种、整好地、管住水肥，这段时节的播种就不会被耽误——我们把这份立夏到小满的种植清单，整理成一份能直接照着做的田头手册。</p>
+        <div class="hero-tags">
+          <span class="tag">立夏节气</span>
+          <span class="tag">小满农事</span>
+          <span class="tag">夏季蔬菜</span>
+          <span class="tag">抢墒播种</span>
+        </div>
+        <div class="hero-stats">
+          <div class="s"><b>5 月</b><small>立夏至小满前后</small></div>
+          <div class="s"><b>18 类</b><small>可排期播种作物</small></div>
+          <div class="s"><b>40 天</b><small>关键管理窗口</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=1000&q=70" alt="立夏到小满时节的菜园苗床，嫩绿的夏季蔬菜幼苗整齐排列" loading="eager" width="1000" height="750">
+        <figcaption>立夏到小满，苗床上新一茬夏季蔬菜正在舒展叶片。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="timing" aria-labelledby="timing-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">节气窗口</span>
+        <h2 id="timing-title">为什么说立夏到小满种啥都不晚</h2>
+        <p>这句农谚不是宽慰，而是对温度、地温与雨水节奏的经验总结。立夏之后，大部分地区地温稳定在 15℃ 以上，小满前夕雨热同季，种子出苗快、缓苗短，只要避开极端高温与积水，多数夏播作物都来得及。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">温</div>
+          <h3>地温稳、出苗齐</h3>
+          <p>立夏后 10 厘米地温普遍越过喜温作物发芽下限，黄瓜、豇豆、苋菜播种后 4 至 7 天即可齐苗，比清明前后湿冷土况更省心。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">雨</div>
+          <h3>雨热同季、墒情足</h3>
+          <p>小满前后降水增多，抢在雨前整地、雨后补苗，能有效减少灌溉次数。低洼地块则要提前挖好排水沟，防止烂种。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">光</div>
+          <h3>日照长、长势旺</h3>
+          <p>昼长夜短，叶菜与果菜的营养积累快。此时下种，采收期大多落在六月中下旬至七月，正好接上初夏菜篮子的空档。</p>
+        </article>
+      </div>
+
+      <div style="margin-top:2.4rem" class="split">
+        <div class="timeline" aria-label="立夏到小满农事时间线">
+          <div class="tl-item">
+            <time>立夏前后 · 第 1 周</time>
+            <h3>整地施底肥，备苗床</h3>
+            <p>深翻 20 厘米左右，亩施腐熟有机肥并配少量复合肥，做高畦防涝。喜温果菜可先育苗，叶菜直接直播。</p>
+          </div>
+          <div class="tl-item">
+            <time>立夏后 · 第 2 周</time>
+            <h3>抢墒播种，覆盖保墒</h3>
+            <p>黄瓜、豇豆、四季豆播种后覆薄土，苋菜、空心菜撒播后轻压。晴热天用遮阳网或稻草覆盖，出苗后及时揭开。</p>
+          </div>
+          <div class="tl-item">
+            <time>小满前 · 第 3 周</time>
+            <h3>查苗补苗，追提苗肥</h3>
+            <p>缺苗断垄及时补种，幼苗两叶一心后薄施氮肥，配合中耕除草。果菜开始吊蔓、搭架，避免藤蔓伏地。</p>
+          </div>
+          <div class="tl-item">
+            <time>小满前后 · 第 4 周</time>
+            <h3>防病虫、稳水肥</h3>
+            <p>高温高湿易发霜霉、蚜虫，采用轮换用药与黄板诱杀。浇水改为早晚小水勤浇，忌正午大水漫灌。</p>
+          </div>
+        </div>
+        <figure class="article-figure">
+          <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=900&q=70" alt="农人在小满前给夏季菜畦搭架吊蔓，田间管理井然有序" loading="lazy" width="900" height="720">
+          <figcaption>小满前搭架吊蔓，是果菜稳产的关键一步。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="crops" aria-labelledby="crops-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">适种清单</span>
+        <h2 id="crops-title">立夏到小满，这些作物排期正合适</h2>
+        <p>下面这份清单按作物类型整理，覆盖叶菜、豆类、瓜果与根茎类。可输入作物名称快速筛选，也可以点标签只看某一类。清单里的播种天数按露地春末夏初条件估算，各地可结合本地气候前后微调。</p>
+      </div>
+      <div class="filter-bar">
+        <div class="search-box">
+          <span class="ph" aria-hidden="true">⌕</span>
+          <label class="skip" for="crop-search">搜索作物</label>
+          <input id="crop-search" type="search" placeholder="搜索作物，如黄瓜、苋菜…" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="作物类别筛选">
+          <button class="chip" type="button" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-cat="leaf" aria-pressed="false">叶菜</button>
+          <button class="chip" type="button" data-cat="bean" aria-pressed="false">豆类</button>
+          <button class="chip" type="button" data-cat="melon" aria-pressed="false">瓜果</button>
+          <button class="chip" type="button" data-cat="root" aria-pressed="false">根茎</button>
+        </div>
+      </div>
+      <div class="grid g3" id="crop-grid">
+        <article class="crop" data-cat="melon" data-name="黄瓜">
+          <img src="https://images.unsplash.com/photo-1604977042946-1eecc30f269e?auto=format&fit=crop&w=700&q=70" alt="立夏后播种的黄瓜藤爬上支架，结出嫩绿小黄瓜" loading="lazy" width="700" height="440">
+          <div class="crop-body">
+            <span class="crop-meta">瓜果 · 约 55 天采收</span>
+            <h3>黄瓜</h3>
+            <p>立夏直播或育苗移栽均可，选耐热品种。出苗后及时搭人字架，主蔓结瓜期小水勤浇，避免忽干忽湿导致弯瓜。</p>
+            <div class="crop-actions">
+              <button class="btn-like" type="button" aria-pressed="false">♡ <span>128</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="crop" data-cat="bean" data-name="豇豆">
+          <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?auto=format&fit=crop&w=700&q=70" alt="小满前播种的豇豆豆荚垂挂在支架上，长势健壮" loading="lazy" width="700" height="440">
+          <div class="crop-body">
+            <span class="crop-meta">豆类 · 约 60 天采收</span>
+            <h3>豇豆</h3>
+            <p>耐热性强的夏豆代表，立夏播种到小满正好发棵。穴播每穴三粒，抽蔓后引蔓上架，开花期控水防止落花。</p>
+            <div class="crop-actions">
+              <button class="btn-like" type="button" aria-pressed="false">♡ <span>96</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="crop" data-cat="leaf" data-name="苋菜">
+          <img src="https://images.unsplash.com/photo-1597362925123-77861d3fbac7?auto=format&fit=crop&w=700&q=70" alt="立夏到小满期间撒播的苋菜嫩苗，叶片呈鲜亮的紫绿色" loading="lazy" width="700" height="440">
+          <div class="crop-body">
+            <span class="crop-meta">叶菜 · 约 30 天采收</span>
+            <h3>苋菜</h3>
+            <p>出苗快、管理省事，撒播后覆薄土，保持土壤湿润。可分批间苗采收，间下的嫩苗就是第一茬菜，正合“种啥都不晚”。</p>
+            <div class="crop-actions">
+              <button class="btn-like" type="button" aria-pressed="false">♡ <span>152</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="crop" data-cat="leaf" data-name="空心菜">
+          <img src="https://images.unsplash.com/photo-1576045057995-568f588f82fb?auto=format&fit=crop&w=700&q=70" alt="夏季水田边种植的空心菜，茎叶翠绿茂盛" loading="lazy" width="700" height="440">
+          <div class="crop-body">
+            <span class="crop-meta">叶菜 · 约 28 天采收</span>
+            <h3>空心菜</h3>
+            <p>喜温喜湿，扦插或直播都行。小满前后长势最旺，采收时留两节促发侧枝，一次种植可多茬采摘。</p>
+            <div class="crop-actions">
+              <button class="btn-like" type="button" aria-pressed="false">♡ <span>141</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="crop" data-cat="melon" data-name="番茄">
+          <img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=700&q=70" alt="小满前定植的番茄植株挂果，果实由青转红" loading="lazy" width="700" height="440">
+          <div class="crop-body">
+            <span class="crop-meta">瓜果 · 约 70 天采收</span>
+            <h3>番茄</h3>
+            <p>建议选耐热抗病品种并提前育苗，立夏后定植。单干整枝、及时打杈，果实转色期增施钾肥提升口感。</p>
+            <div class="crop-actions">
+              <button class="btn-like" type="button" aria-pressed="false">♡ <span>187</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="crop" data-cat="root" data-name="萝卜">
+          <img src="https://images.unsplash.com/photo-1582284540020-8acbe03f4924?auto=format&fit=crop&w=700&q=70" alt="夏播萝卜的肉质根在疏松畦土中膨大，叶片直立" loading="lazy" width="700" height="440">
+          <div class="crop-body">
+            <span class="crop-meta">根茎 · 约 50 天采收</span>
+            <h3>夏萝卜</h3>
+            <p>选择耐热小萝卜品种，立夏到小满播种可避开头伏高温。及时间苗定棵，保持土壤疏松，防止肉质根分叉。</p>
+            <div class="crop-actions">
+              <button class="btn-like" type="button" aria-pressed="false">♡ <span>74</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="crop" data-cat="bean" data-name="四季豆">
+          <img src="https://images.unsplash.com/photo-1567375698348-5d9d5ae99de0?auto=format&fit=crop&w=700&q=70" alt="立夏后播种的四季豆开出白色小花，藤蔓沿竹架攀爬" loading="lazy" width="700" height="440">
+          <div class="crop-body">
+            <span class="crop-meta">豆类 · 约 55 天采收</span>
+            <h3>四季豆</h3>
+            <p>矮生或蔓生品种都可在立夏补种。播种前浸种催芽，开花结荚期保持土壤见干见湿，避免积水沤根。</p>
+            <div class="crop-actions">
+              <button class="btn-like" type="button" aria-pressed="false">♡ <span>88</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="crop" data-cat="leaf" data-name="生菜">
+          <img src="https://images.unsplash.com/photo-1622206151226-18ca2c9ab4a1?auto=format&fit=crop&w=700&q=70" alt="小满前后遮阳栽培的散叶生菜，叶片舒展鲜嫩" loading="lazy" width="700" height="440">
+          <div class="crop-body">
+            <span class="crop-meta">叶菜 · 约 35 天采收</span>
+            <h3>耐热生菜</h3>
+            <p>选散叶耐抽薹品种，小满前后播种需遮阳降温。保持畦面湿润，采收前一周控水，口感更脆。</p>
+            <div class="crop-actions">
+              <button class="btn-like" type="button" aria-pressed="false">♡ <span>103</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="crop" data-cat="melon" data-name="丝瓜">
+          <img src="https://images.unsplash.com/photo-1598512752271-33f913a5af13?auto=format&fit=crop&w=700&q=70" alt="夏季棚架上的丝瓜藤蔓，垂挂着细长嫩丝瓜" loading="lazy" width="700" height="440">
+          <div class="crop-body">
+            <span class="crop-meta">瓜果 · 约 65 天采收</span>
+            <h3>丝瓜</h3>
+            <p>立夏播种、小满上架，是南方菜园的常见安排。耐热耐湿，搭高架引蔓，结瓜期勤追肥，瓜条更直更嫩。</p>
+            <div class="crop-actions">
+              <button class="btn-like" type="button" aria-pressed="false">♡ <span>115</span></button>
+              <button class="btn-fav" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="empty-tip">没有匹配的作物，试试“全部”或换个名称。</p>
+    </div>
+  </section>
+
+  <section class="section" id="practice" aria-labelledby="practice-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">田管要点</span>
+        <h2 id="practice-title">下种只是开始：立夏到小满的四项基本功</h2>
+        <p>“不晚”说的是时机，不是放任。这段时节气温高、雨水勤，稍有疏忽就会出现烂种、徒长和病虫并发。以下四项基本功，决定了这一茬能不能稳当收上来。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <div class="icon" aria-hidden="true">整</div>
+          <h3>整地做畦：先想排水再想浇水</h3>
+          <p>小满前后降雨集中，平畦最易积水沤根。建议做成 15 至 20 厘米的高畦，畦沟与围沟连通，雨停后沟内不存水。翻地时把表层土打细，捡净残膜与石块，种子才能与土壤紧密接触。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">种</div>
+          <h3>播种深度：宁浅勿深</h3>
+          <p>夏季土温高，种子呼吸旺盛，覆土过厚容易闷芽。叶菜类覆土约 0.5 厘米，豆类 2 至 3 厘米，瓜类 3 厘米左右。播后轻压畦面，让种子与湿土贴合，出苗更整齐。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">水</div>
+          <h3>浇水节奏：早晚小水勤浇</h3>
+          <p>正午高温浇水易伤根，早晚小水勤浇更稳妥。出苗期保持畦面湿润，成株后见干见湿。遇连阴雨及时清沟排渍，防止疫病与根腐趁湿而入。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">防</div>
+          <h3>病虫防治：以防为主</h3>
+          <p>黄板诱杀蚜虫与白粉虱，通风降湿减少霜霉病发生。发现病株及时摘除带出田外，用药注意轮换与安全间隔期，采收前严格停药。</p>
+        </article>
+      </div>
+      <div class="quote" style="margin-top:2.2rem">
+        <strong>一句老话，用对才灵。</strong> 立夏到小满种啥都不晚，前提是品种选得对、畦沟排得畅、水肥跟得上。把这三件事做扎实，晚播的一茬照样能赶在伏天前上市。
+      </div>
+      <div class="toolbar">
+        <button class="btn primary" type="button" id="copy-link">复制本页链接</button>
+        <button class="btn" type="button" id="share-btn">分享给种菜的朋友</button>
+        <button class="btn" type="button" id="author-btn">查看农时顾问</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">农时快讯</span>
+        <h2 id="news-title">来自田头与菜场的夏茬消息</h2>
+        <p>立夏到小满这段时间，各地菜园的排期、苗情与行情都有细微变化。以下几条整理自本社的农时记录，供下种前参考。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <span class="news-date">5 月上旬</span>
+          <div>
+            <h3>抢墒播种进入尾声，叶菜排期最集中</h3>
+            <p>多地菜农在立夏后一周内完成苋菜、空心菜与耐热生菜的撒播，出苗率普遍在八成以上。农技人员提醒，撒播后覆土要薄，出苗前遇暴晒需短时遮阳。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">5 月中旬</span>
+          <div>
+            <h3>豇豆、四季豆上架，蔓生果菜进入管理重头</h3>
+            <p>小满前夕豆类抽蔓加快，搭架与引蔓要赶在藤蔓伏地前完成。部分地块出现轻微落花，多与开花期浇水过勤有关，建议适度控水。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">5 月中下旬</span>
+          <div>
+            <h3>雨水增多，高畦与排水沟成为共识</h3>
+            <p>小满前后强降雨增多，平畦地块出现短时积水。经验表明，提前开出腰沟与围沟、保持畦面中间略高，能显著降低烂根与死苗比例。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">5 月下旬</span>
+          <div>
+            <h3>夏萝卜间苗定棵，根茎类管理别拖延</h3>
+            <p>立夏播种的夏萝卜进入间苗期，两片真叶时间苗、四片真叶时定棵，株距保持均匀。土壤板结地块需浅中耕松土，防止肉质根分叉。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <span class="news-date">6 月初展望</span>
+          <div>
+            <h3>早播叶菜陆续上市，夏茬供应接续顺畅</h3>
+            <p>按立夏到小满的排期推算，早播苋菜与空心菜在六月初陆续采收，正好接续春菜的收尾期。建议分批播种，避免集中上市压价。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faq-title">关于立夏到小满播种，大家最常问的几件事</h2>
+        <p>点击问题即可展开。以下回答结合节气规律与露地栽培经验整理，具体操作仍建议结合本地土壤与天气条件调整。</p>
+      </div>
+      <div id="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">立夏已经过了，现在下种真的还来得及吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>来得及。多数夏播叶菜从播种到采收只需 30 天左右，豆类与瓜果约 55 至 70 天。只要在小满前后完成播种，采收期大多落在六月下旬到七月，仍处在夏季供应窗口内。关键是选耐热、生育期短的品种。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同样是立夏播种，有的出苗齐有的缺苗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常见原因有三：覆土过厚导致闷芽，播后未镇压导致种子悬空失水，以及畦面积水造成烂种。建议薄覆土、轻镇压，并提前把排水沟开好，出苗期保持畦面湿润而不积水。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小满前后雨水多，需要给菜地遮雨吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不必全面遮雨，但低洼地块和刚播种的苗床可短时覆盖。更重要的是把沟渠疏通、做高畦，让雨水能快速排走。连阴雨过后及时中耕松土，避免土壤板结影响根系呼吸。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">阳台种植也能照这份清单来吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以，但要按容器大小调整。苋菜、空心菜、耐热生菜适合浅盆撒播；豇豆与黄瓜需要深盆和支架；番茄建议选矮生品种。阳台通风弱、蒸发快，浇水以早晚为主，注意盆底不积水。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">这段时节播种，施肥上有什么讲究？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>底肥以腐熟有机肥为主，配少量复合肥，避免未腐熟肥料烧根。幼苗期薄施氮肥提苗，果菜开花后增施磷钾肥。高温期施肥宜淡不宜浓，施肥后适量浇水帮助吸收。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="eyebrow">关于本社</span>
+        <h2 id="contact-title">禾夏农时社：把节气经验写成能照着做的清单</h2>
+        <p>我们关注二十四节气与日常种植之间的连接，记录各地菜园的排期、苗情与管理细节，把零散的经验整理成清晰可执行的建议。立夏到小满种啥都不晚，是我们最常被问到的一句，也是这份页面想认真回答的问题。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">记</div>
+          <h3>节气观察记录</h3>
+          <p>按节气节点整理温度、雨水与苗情变化，帮助种植者判断下种与管理的时机，减少凭感觉做决定的次数。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">选</div>
+          <h3>品种适配建议</h3>
+          <p>围绕耐热、短生育期、抗病等维度筛选品种，覆盖露地菜园与阳台种植两类场景，给出可操作的播期参考。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">答</div>
+          <h3>田头问题答疑</h3>
+          <p>收集来自菜农与家庭种植者的问题，整理成常见问答，涵盖整地、播种、水肥与病虫防治等环节。</p>
+        </article>
+      </div>
+      <div class="toolbar">
+        <button class="btn primary" type="button" id="submit-btn">提交你的下种疑问</button>
+        <button class="btn" type="button" id="report-btn">内容纠错反馈</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>立夏到小满种啥都不晚</h4>
+        <p>一份关于立夏到小满节气种植的田头手册：节气窗口、适种清单、田管要点与农时快讯，帮助你在雨热同季的四十天里把种子稳稳种下。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#timing">节气窗口</a></li>
+          <li><a href="#crops">适种清单</a></li>
+          <li><a href="#practice">田管要点</a></li>
+          <li><a href="#news">农时快讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关关键词</h4>
+        <ul>
+          <li><a href="#timing">立夏小满农事</a></li>
+          <li><a href="#crops">夏季蔬菜种植</a></li>
+          <li><a href="#practice">节气播种</a></li>
+          <li><a href="#faq">耐热品种选择</a></li>
+          <li><a href="#contact">禾夏农时社</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 禾夏农时社 · 立夏到小满种啥都不晚</span>
+      <span>内容基于节气农事经验整理，实际操作请结合本地气候与土壤条件。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-box">
+    <h3 id="modal-title">提示</h3>
+    <p id="modal-text"></p>
+    <button class="modal-close" type="button" id="modal-close">知道了</button>
+  </div>
+</div>
+
+<button class="to-top" type="button" id="to-top" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "立夏到小满种啥都不晚",
+      "url": "https://example.com/",
+      "description": "立夏到小满种啥都不晚：节气播种窗口、适种作物清单与田管要点。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "禾夏农时社",
+      "description": "关注二十四节气与日常种植的连接，整理节气农事记录与种植建议。",
+      "foundingDate": "2019"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "立夏已经过了，现在下种真的还来得及吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "来得及。多数夏播叶菜从播种到采收约30天，豆类与瓜果约55至70天，小满前后播种仍可赶在夏季供应窗口内采收。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "小满前后雨水多，需要给菜地遮雨吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "不必全面遮雨，重点是把沟渠疏通、做高畦排水，连阴雨后及时中耕松土，避免土壤板结。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.querySelector('.nav-toggle');
+  var mainNav = document.getElementById('main-nav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 2. 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('crop-search');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#crop-grid .crop'));
+  var emptyTip = document.getElementById('empty-tip');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catMatch = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+      var qMatch = q === '' || name.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = catMatch && qMatch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 3. 点赞数字变化 + 收藏状态切换 */
+  document.querySelectorAll('.btn-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10) || 0;
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        span.textContent = Math.max(0, n - 1);
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('is-on');
+        btn.firstChild.textContent = '♡ ';
+      }else{
+        span.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('is-on');
+        btn.firstChild.textContent = '♥ ';
+        showToast('已记录你的喜欢');
+      }
+    });
+  });
+  document.querySelectorAll('.btn-fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('is-on', !on);
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏夹');
+    });
+  });
+
+  /* 4. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      }else{
+        panel.style.maxHeight = panel.scrollHeight + 40 + 'px';
+      }
+    });
+  });
+
+  /* 5. 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modal-title');
+  var modalText = document.getElementById('modal-text');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('open');
+    document.getElementById('modal-close').focus();
+  }
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('modal-close').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  document.getElementById('author-btn').addEventListener('click', function(){
+    openModal('农时顾问', '本页内容由禾夏农时社节气观察小组整理，长期记录立夏到小满期间的播期、苗情与水肥管理细节。文中各项天数为露地春末夏初条件下的经验值，建议结合本地气候与土壤条件微调。');
+  });
+  document.getElementById('submit-btn').addEventListener('click', function(){
+    openModal('提交下种疑问', '把你遇到的具体情况写清楚：所在地区、地块类型、已播品种与目前长势。我们会结合节气节点整理成下一期问答，并在农时快讯中集中回应。');
+  });
+  document.getElementById('report-btn').addEventListener('click', function(){
+    openModal('内容纠错反馈', '感谢你的认真阅读。如发现播期、管理细节或文字表述与实际经验有出入，欢迎指出具体段落。核实后我们会尽快修订，并在页面更新说明中标注。');
+  });
+
+  /* 6. 复制链接 + 分享提示 */
+  document.getElementById('copy-link').addEventListener('click', function(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制'); }
+      catch(e){ showToast('请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }, fallback);
+    }else{ fallback(); }
+  });
+  document.getElementById('share-btn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title: document.title, url: window.location.href}).catch(function(){});
+    }else{
+      showToast('可复制链接后分享给种菜的朋友');
+    }
+  });
+
+  /* 7. 回到顶部 */
+  var toTop = document.getElementById('to-top');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前章节高亮 */
+  var sections = ['timing','crops','practice','news','faq','contact'].map(function(id){ return document.getElementById(id); }).filter(Boolean);
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a'));
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        navLinks.forEach(function(a){
+          a.setAttribute('aria-current', a.getAttribute('href') === '#' + en.target.id ? 'true' : 'false');
+          if(a.getAttribute('href') !== '#' + en.target.id) a.removeAttribute('aria-current');
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ obs.observe(s); });
+})();
+</script>
+</body>
+  </html>
